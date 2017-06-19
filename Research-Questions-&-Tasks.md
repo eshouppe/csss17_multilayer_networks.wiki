@@ -1,12 +1,22 @@
-An ongoing list of research questions:
-1. What are the network metrics of these plant-pollinator networks?
-2. What is the spatial distribution of generalists vs. specialists in the networks?
-3. Does the spatial distribution of generalists vs. specialists in the network different from a null model?
-4. Does the theory of island biogeography still hold -- do we see more species on the mainland and their migration to the islands?
-5. Null model of the distance between the sites, randomize the distances and see if major patterns still hold?
-6. Examine the multi-layer network metrics and understand what they are?
-7. Discussion -- what happens if there is no interaction between the layers?
-8. Ecological hypotheses:
-- Usually there are 2.5x pollinators:plants, individual networks and larger global metric -- do we see this pattern across islands? If we lose pollinators, do the plants drop disappear? If we lose plants, will the pollinators disappear?
-- Ecological correlate: Gather rain and wind data for Jan-April for the year in which this data was collected.
+**An ongoing list of research questions**
 
+**Network Questions:**
+
+Basic:
+
+1. [Vale & Ella] Look into multilayer network metrics & mathematics behind them
+2. [Vale, Deepa, & Surendra] plot distance map between sites
+3. [Emily] multilayer python package
+4. [Surendra] looking into multilayer visualization 
+
+Advanced:
+
+1. Make a null model by randomizing (or using some distribution) the distance between sites and compare the multi-layer network patterns between the null model and the original dataset. Does distance matter and can we evaluate it with this network approach?
+2. Discussion -- what happens if there is no interaction between the layers?
+
+**Ecological Questions:**
+
+1. Island Biogeography Theory: Are island communities subsets of the mainland community?
+2. Specialists & Generalists: What is the pattern of generalists vs specialists across the 14 sites?
+3. Pollinator-Pollinator Ratio: Usually there are 2.5x pollinators:plants. Do we observe this ratio across the mainland and island communities? If we lose the pollinators, do the plants disappear? If we lose plants, will the pollinators disappear?
+4. Ecological correlates: Gather rain and window data for Jan-April (year) in which this dataset was collected and see if those metrics 
