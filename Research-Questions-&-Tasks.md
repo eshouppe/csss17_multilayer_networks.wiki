@@ -1,20 +1,20 @@
-**An ongoing list of research questions**
+## An ongoing list of research questions
 
-**Network Questions:**
+### Network Questions
 
-Basic:
+**Basic:**
 
 1. [Vale, Ella, Deepa] Look into multilayer network metrics & mathematics behind them
 2. [Vale, Deepa, & Surendra] plot distance map between sites
 3. [Emily] multilayer python package
 4. [Surendra] looking into multilayer visualization 
 
-Advanced:
+**Advanced:**
 
 1. Make a null model by randomizing (or using some distribution) the distance between sites and compare the multi-layer network patterns between the null model and the original dataset. Does distance matter and can we evaluate it with this network approach?
 2. Discussion -- what happens if there is no interaction between the layers?
 
-**Ecological Questions:**
+### Ecological Questions
 
 1. Island Biogeography Theory: Are island communities subsets of the mainland community?
 2. Specialists & Generalists: What is the pattern of generalists vs specialists across the 14 sites?
