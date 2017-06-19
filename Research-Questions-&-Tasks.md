@@ -4,7 +4,7 @@
 
 Basic:
 
-1. [Vale & Ella] Look into multilayer network metrics & mathematics behind them
+1. [Vale, Ella, Deepa] Look into multilayer network metrics & mathematics behind them
 2. [Vale, Deepa, & Surendra] plot distance map between sites
 3. [Emily] multilayer python package
 4. [Surendra] looking into multilayer visualization 
