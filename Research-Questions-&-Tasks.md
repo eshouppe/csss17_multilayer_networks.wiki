@@ -21,9 +21,12 @@
 1. Island Biogeography Theory: Are island communities subsets of the mainland community?
 * Look at 'multi edges' - do they all have a component in the layer of the mainland? If there are any edges without a component in the dimension of the mainland layer then this is a pair of nodes with interaction that is specific to an island and not present on mainland.
 * Could also use 'reducibility': “In a network in which each layer is a different community, [reducibility] indicates which of the communities contain unique species and/or interactions.”
+* Versatility: a general centrality measure that considers node importance across multiple layers. This could be useful to explore how important a species is between locations and within the bipartite network. Are mainland species more central across the sites?
+* 
 
 2. Specialists & Generalists: What is the pattern of generalists vs specialists across the 14 sites?
 * 'Node degree correlation across layers' could answer whether generalists and specialists staying so across all / most layers.
+* Beta diversity -- how do networks vary in space and connect this variation to distances between sites. The original paper looked into beta-diversity, but maybe the multi-layer network beta diversity metric can give us new insight, if it is indeed different.
 
 ### Future Work
 
