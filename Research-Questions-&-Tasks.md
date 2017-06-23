@@ -28,6 +28,8 @@
 * 'Node degree correlation across layers' could answer whether generalists and specialists staying so across all / most layers.
 * Beta diversity -- how do networks vary in space and connect this variation to distances between sites. The original paper looked into beta-diversity, but maybe the multi-layer network beta diversity metric can give us new insight, if it is indeed different.
 
+3. Identify the most central agents in the entire network and remove them and see what happens -- does the plant-pollinator network collapse?
+
 ### Future Work
 
 1. Pollinator-Pollinator Ratio: Usually there are 2.5x pollinators:plants. Do we observe this ratio across the mainland and island communities? If we lose the pollinators, do the plants disappear? If we lose plants, will the pollinators disappear?
