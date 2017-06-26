@@ -5,7 +5,7 @@
 [http://biorxiv.org/content/biorxiv/early/2017/05/10/112540.full.pdf]
 
 | Metric  | Definition | Citation | Use |
-| ------------- | ------------- |          | |
+| ------------- | ------------- | ------------- | ------------- |
 | Order (S)  | number of nodes  |          | |
 | Size (L)  | number of links  |          | |
 | Connectance (C_0)  | L/m: number of links/ number of possible links. In a bipartite network (plant x poll)  | Dunne et al. 2002 ; Montoya et al., 2006 ; Vieira & Almeida-Neto, 2015 |good estimate of community stability to perturbation|
