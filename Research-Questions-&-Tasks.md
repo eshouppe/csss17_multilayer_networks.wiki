@@ -1,5 +1,11 @@
 ## An ongoing list of research questions
 
+In the plant-pollinator system across the Canary Islands and NW Sahara Desert, we will employ a multi-site network analysis, wherein local interaction networks exist in a meta-community landscape. This meta-community context requires representation of the individual site communities into a multi-layer network or network-of-networks.
+
+Challenges:
+1. Species are shared across sites and two nodes in the whole network could represent the same species.
+2. Networks are connected by species movement; however, we do not have that data, only static site PP networks.
+
 ### Network Questions
 
 **Basic:**
