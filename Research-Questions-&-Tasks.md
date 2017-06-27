@@ -1,3 +1,13 @@
+Questions for Dr. De Bacco
+1. Multi-degree / Multi-edge / Versatility / Reducibility (Jensen-Shannon Ent.) / Beta-Diversity
+2. Metanetwork vs Inter-Layer Edge (node-node inter-layer vs. plant-pollinator network of networks)
+3. How to incorporate measures of distance into a network topology, esp. with multi-layer?
+4. Spatial multi-layer network reference? 
+5. Any other metrics that would be useful?
+6. Many beta-diversity metrics -- is there one that is best fit for our question?
+7. For the math we know -- does it make sense to have different types of edges (intra-layer interactions & inter-layer distance/similarity)? Or should we only have the same type of edges between layers and within layers?
+8. Null model -- scramble distances or similarities between sites? Any suggestions for a simple null model?
+
 ## An ongoing list of research questions
 
 In the plant-pollinator system across the Canary Islands and NW Sahara Desert, we will employ a multi-site network analysis, wherein local interaction networks exist in a meta-community landscape. This meta-community context requires representation of the individual site communities into a multi-layer network or network-of-networks.
